@@ -1,0 +1,4 @@
+1. Pull remote manifests via Drive.
+2. Run `conv-diff`.
+3. Manually resolve conflicts for now.
+4. Apply deltas.

@@ -1,0 +1,2 @@
+Mission: Unify device state, enable collaborative swarm coding without tunnels.
+Requirement: Zero-priv escalation, Git-based config sync, Drive-based state relay.
